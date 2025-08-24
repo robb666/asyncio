@@ -10,8 +10,8 @@ async def fetch_data(param):
 
 
 async def main():
-    task1 = asyncio.create_task(fetch_data(1))
-    task2 = asyncio.create_task(fetch_data(2))
+    task1 = asyncio.create_task(fetch_data(2))
+    task2 = asyncio.create_task(fetch_data(4))
     result1 = await task1
     print("Task 1 fully completed")
     result2 = await task2
